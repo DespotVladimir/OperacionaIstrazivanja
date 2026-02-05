@@ -1,5 +1,6 @@
 import random
 import time
+import copy
 
 class Individual:
     def __init__(self, node_ids, genes=None):
